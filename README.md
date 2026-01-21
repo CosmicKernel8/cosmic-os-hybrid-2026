@@ -63,13 +63,7 @@ jupyter notebook notebooks/main_inference_demo.ipynb
 * **ACT DR6**: Atacama Cosmology Telescope Data
 * **Pantheon+**: Scolnic et al. (2022)
 
-## ✉️ Contact
 
-Questions or collaboration inquiries?
-
-**Author**: [Your Name/Username]
-
-**Dream**: Global Engineer (Chungbuk Tech High School, South Korea)
 
 
 
