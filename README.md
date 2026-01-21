@@ -42,14 +42,14 @@ We propose a **Hybrid Dark Energy Framework** that effectively addresses the $H_
 ## ⚙️ Installation & Quick Start
 
 ```bash
-# 1. Clone the repository
+## 1. Clone the repository
 git clone [https://github.com/YourUsername/Cosmic-OS-v16.8.git](https://github.com/YourUsername/Cosmic-OS-v16.8.git)
 cd Cosmic-OS-v16.8
 
-# 2. Install dependencies
+## 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Run the inference demo
+## 3. Run the inference demo
 jupyter notebook notebooks/main_inference_demo.ipynb
 
 ```
