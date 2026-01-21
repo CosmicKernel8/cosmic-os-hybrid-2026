@@ -1,4 +1,3 @@
-```markdown
 # 🌌 Cosmic OS v16.8.24
 > **Alleviating $H_0$ & $S_8$ Tensions with Neural-Accelerated Hybrid Inference**
 
