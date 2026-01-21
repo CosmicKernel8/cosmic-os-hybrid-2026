@@ -1,7 +1,7 @@
 # src/likelihoods.py
 """
 Likelihood functions for Cosmic OS v16.8.24
-Implements chi² terms for major cosmological probes (2026 data release level)
+Implements chi² terms for major cosmological probes (2026 data release level) 
 """
 
 import torch
