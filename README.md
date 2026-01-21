@@ -43,7 +43,7 @@ We propose a **Hybrid Dark Energy Framework** that effectively addresses the $H_
 
 ```bash
 ## 1. Clone the repository
-git clone [https://github.com/YourUsername/Cosmic-OS-v16.8.git](https://github.com/YourUsername/Cosmic-OS-v16.8.git)
+git clone [https://github.com/YourUsername/Cosmic-OS-v16.8.git](https://github.com/CosmicKernel8/Cosmic-OS-v16.8.git)
 cd Cosmic-OS-v16.8
 
 ## 2. Install dependencies
