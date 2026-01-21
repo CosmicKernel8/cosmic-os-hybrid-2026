@@ -1,4 +1,4 @@
-# Cosmic OS v16.8.24  
+# 🌌 Cosmic OS v16.8.24  
 **Alleviating H₀ & S₈ Tensions with Neural-Accelerated Inference**
 
 [![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-red)](https://arxiv.org)  
@@ -8,7 +8,7 @@
 Reproducibility package for the paper:  
 **Alleviating Cosmological Tensions with a Hybrid Dark Energy Framework and Neural-Accelerated Inference**
 
-### Key Results (2026.01.21)
+### 🗝️ Key Results (2026.01.21)
 - H₀ = 71.1 ± 0.8 km/s/Mpc (tension with SH0ES reduced to ~1.05σ)  
 - f_EDE ≈ 0.078 ± 0.020  
 - Σm_ν ≈ 0.063 ± 0.010 eV (normal hierarchy strongly favored)  
@@ -19,7 +19,7 @@ Reproducibility package for the paper:
 ![Thawing Dark Energy Evolution](figures/wz_evolution.png)  
 ![Surrogate Validation: H(z) vs Friedmann](figures/surrogate_validation.png)
 
-### Quick Start
+### 🏃 Quick Start
 ```bash
 # 1. Clone & enter
 git clone https://github.com/CosmicKernel8/cosmic-os-hybrid-2026.git
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/main_inference_demo.ipynb
 ```
 
-### Repository Structure
+### 📕Repository Structure
 ```
 .
 ├── notebooks/                  # Reproducibility & demo notebooks
@@ -57,7 +57,7 @@ jupyter notebook notebooks/main_inference_demo.ipynb
 └── LICENSE
 ```
 
-### Data Sources
+### 📈 Data Sources
 - DESI DR2 BAO & Ly-α: https://data.desi.lbl.gov/public/dr2/  
 - Planck PR4: Planck Legacy Archive  
 - ACT DR6 lensing: https://act.princeton.edu/public/data  
