@@ -84,13 +84,6 @@ jupyter notebook notebooks/main_inference_demo.ipynb
 
 If you use this framework, please cite our upcoming arXiv paper.
 
-**Questions?** Open an [Issue](https://www.google.com/search?q=https://github.com/CosmicKernel8/cosmic-os-hybrid-2026/issues) or DM **@CosmicKernel8**.
-
-*Happy Cosmology Hacking ♡*
-
-```
-
----
 
 
 
