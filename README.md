@@ -80,9 +80,6 @@ jupyter notebook notebooks/main_inference_demo.ipynb
 
 ---
 
-## ✉️ Contact & Citation
-
-If you use this framework, please cite our upcoming arXiv paper.
 
 
 
